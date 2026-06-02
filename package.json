@@ -1,0 +1,25 @@
+{
+  "name": "nftmarketplace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass scss/style.scss:style/style.css",
+    "sass:watch":"sass --watch scss/style.scss:style/style.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxsadbek/NFTMarketplace.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/maxsadbek/NFTMarketplace/issues"
+  },
+  "homepage": "https://github.com/maxsadbek/NFTMarketplace#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
